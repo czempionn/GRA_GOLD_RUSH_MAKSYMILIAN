@@ -21,7 +21,7 @@ public class Game {
     }
 
     public void start() {
-        // Przykładowe rozstawienie złota i pirytu na start rozgrywki
+
         Board.Coords goldPos = board.getAvailableSquare();
         board.placeToken(goldPos.col(), goldPos.row(), new GoldToken(2.5));
 
@@ -32,7 +32,7 @@ public class Game {
         while (true) {
             board.display();
             System.out.println("Gold: " + player.gold() + " oz");
-            System.out.print("Move (W/A/S/D, Q to quit): ");
+            System.out.print("RUCH (W/A/S/D, Q żeby wyjść): ");
             String input = scanner.nextLine().trim().toUpperCase();
 
             if (input.equals("Q")) {

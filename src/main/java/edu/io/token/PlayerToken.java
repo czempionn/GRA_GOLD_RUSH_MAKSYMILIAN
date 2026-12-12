@@ -43,7 +43,7 @@ public class PlayerToken extends Token {
         }
 
         if (newCol < 0 || newCol >= board.size() || newRow < 0 || newRow >= board.size()) {
-            throw new IllegalArgumentException("Cannot move outside the board");
+            throw new IllegalArgumentException("Nie mozna wyjsc poza plansze");
         }
 
         Token targetToken = board.peekToken(newCol, newRow);

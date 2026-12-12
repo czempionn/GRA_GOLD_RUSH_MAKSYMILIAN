@@ -29,10 +29,10 @@ public class Player {
 
     public void loseGold(double amount) {
         if (amount < 0) {
-            throw new IllegalArgumentException("Gold amount cannot be negative");
+            throw new IllegalArgumentException("Ilość złota nie moze byc ujemna");
         }
         if (gold - amount < 0) {
-            throw new IllegalArgumentException("Not enough gold");
+            throw new IllegalArgumentException("Za mało złota");
         }
         gold -= amount;
     }

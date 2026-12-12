@@ -49,7 +49,7 @@ public class Board {
                 }
             }
         }
-        throw new IllegalStateException("Board is full");
+        throw new IllegalStateException("Plansza jest pelna");
     }
 
     public void display() {
